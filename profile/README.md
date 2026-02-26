@@ -10,7 +10,7 @@ pulsefeed (8-exchange BTC aggregation)
     v
 polymarket-sdk (CLOB API + order execution)
     |
-    +--> polymarket-research (market maker forensics, 104K trades)
+    +--> market-maker-forensics (104K trades, L2 orderbook analysis)
     |
     +--> tweet-volume-ensemble (6-model PMF forecasting)
     |
